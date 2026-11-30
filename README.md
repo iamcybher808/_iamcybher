@@ -1,11 +1,10 @@
-
 <div align="center">
 
-# ▀▄▀▄ H͓̽E͓̽L͓̽L͓̽O͓̽,͓̽ M͓̽Y͓̽ N͓̽A͓̽M͓̽E͓̽ I͓̽S͓̽ C͓̽Y͓̽ ▀▄▀▄
+![alt text](image.png)
 
 ### `Detection Engineering | Threat Hunting | Threat Research`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Defending+the+digital+world;Detecting+threats+before+they+escalate;Hunting+adversaries+through+data;Building+a+stronger+cybersecurity+community" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Defending+The+Digital+World;Detecting+Adversaries+Through+Data;Hunting+For+Phishy+ Behavior" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/cwrigh/)
 [![Medium](https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@c.personalblog)
@@ -14,33 +13,26 @@
 
 ---
 
-##  navigation.exe
+##  Navigation.exe
 
 - [👩‍💻 About Me](#-who-is-cy)
-- [🎯 My Objective](#-the-mission)
+- [🎯 My Mission](#-the-mission)
 - [🛡️ Areas of Expertise](#-security-specializations)
 - [🔬 Projects](#-projects)
-- [📚 Lab Walkthroughs & Blogs](#-knowledge-base)
+- [📚 Knowledge Base](#-knowledge-base)
 - [🤝 Community & Mentorship](#-community--mentorship)
 - [📬 Connect](#-lets-connect)
 
 ---
 
-## 👩‍💻 Who Is CY?
-
-```text
-[+] Initializing CY's cybersecurity profile...
-[+] Loading Blue Team capabilities...
-[+] Activating threat detection mindset...
-[+] Status: Ready to defend.
-```
-
+## 👩‍💻 Who Is Cy?
 I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
 
+- Adversary Behavior Analysis
+- Email Security
 - Threat Detection Engineering
 - Threat Hunting
 - Threat Research
-- Adversary Behavior Analysis
 - Security Monitoring & Response
 
 My passion lies in developing scalable detection capabilities, identifying adversary behaviors, and strengthening an organization's security posture.
@@ -54,9 +46,7 @@ I believe in giving back to the community through mentorship, knowledge sharing,
 ---
 
 ## 🎯 The Mission
-
-<details>
-<summary><b>🧬 From Pre-Med to Cybersecurity — My Career Change Story</b></summary>
+<summary><b>🧬 From Pre-Med to Cybersecurity — My Career Change Story
 
 My journey into technology wasn't exactly traditional.
 
@@ -100,18 +90,10 @@ The tables have turned, but the investigative mindset remains the same.
 
 ## 🔬 Projects
 
-> Welcome to my cybersecurity laboratory.
-
 Explore my hands-on work, technical investigations, detection development, and security research.
 
 <details>
 <summary><b>🛡️ Blue Team Projects</b></summary>
-
-- Detection Engineering
-- Security Monitoring
-- Threat Detection Use Cases
-- Log Analysis
-- Incident Investigation
 
 *Add project descriptions and repository links here.*
 
@@ -120,22 +102,12 @@ Explore my hands-on work, technical investigations, detection development, and s
 <details>
 <summary><b>🔍 Threat Hunting & Research</b></summary>
 
-- Threat Hunting Investigations
-- Adversary Behavior Analysis
-- MITRE ATT&CK Mapping
-- Threat Intelligence Research
-
 *Add investigation write-ups and repository links here.*
 
 </details>
 
 <details>
 <summary><b>🧪 Home Lab & Security Experiments</b></summary>
-
-- SIEM Implementations
-- Security Tool Configurations
-- Log Collection & Analysis
-- Detection Testing
 
 *Add lab documentation and screenshots here.*
 
@@ -164,7 +136,7 @@ Cybersecurity is a community, not a competition.
 
 I am passionate about helping aspiring cybersecurity professionals navigate their journeys, especially individuals transitioning into technology from other fields.
 
-My goal is to:
+Serving the Community:
 
 - 🌱 Mentor emerging and junior cybersecurity professionals.
 - 🧠 Share technical knowledge and practical experience.
