@@ -1,6 +1,6 @@
 <div align="center">
 
-![alt text](image-1.png)
+![alt text](image.png)
 
 ### `Detection Engineering | Threat Hunting | Threat Research`
 
