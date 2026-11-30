@@ -19,7 +19,7 @@
 - [📬 Connect](#-lets-connect)
 
 ---
-## 👩‍💻 Who Am I?
+## 👩‍💻 Who Am I
 Hi, I am Cy. I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
 
 - Adversary Behavior Analysis
