@@ -1,6 +1,6 @@
 <div align="center">
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 ### `Detection Engineering | Threat Hunting | Threat Research`
 
@@ -19,7 +19,7 @@
 - [🛡️ Areas of Expertise](#-security-specializations)
 - [🔬 Projects](#-projects)
 - [📚 Knowledge Base](#-knowledge-base)
-- [🤝 Community & Mentorship](#-community-mentorship)
+- [🤝 Community & Mentorship](#-community-&-mentorship)
 - [📬 Connect](#-lets-connect)
 
 ---
