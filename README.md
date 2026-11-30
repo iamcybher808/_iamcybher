@@ -12,7 +12,6 @@
 </div>
 
 ---
-
 ##  Navigation.exe
 
 - [👩‍💻 About Me](#-who-is-cy)
@@ -20,11 +19,10 @@
 - [🛡️ Areas of Expertise](#-security-specializations)
 - [🔬 Projects](#-projects)
 - [📚 Knowledge Base](#-knowledge-base)
-- [🤝 Community & Mentorship](#-community--mentorship)
+- [🤝 Community & Mentorship](#-community-mentorship)
 - [📬 Connect](#-lets-connect)
 
 ---
-
 ## 👩‍💻 Who Is Cy?
 I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
 
@@ -44,9 +42,8 @@ I believe in giving back to the community through mentorship, knowledge sharing,
 ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 ---
-
 ## 🎯 The Mission
-<summary><b>🧬 From Pre-Med to Cybersecurity — My Career Change Story
+🧬 From Pre-Med to Cybersecurity — My Career Change Story
 
 My journey into technology wasn't exactly traditional.
 
@@ -74,7 +71,6 @@ The tables have turned, but the investigative mindset remains the same.
 </details>
 
 ---
-
 ## 🛡️ Security Specializations
 
 | Domain | Focus |
@@ -87,7 +83,6 @@ The tables have turned, but the investigative mindset remains the same.
 | 🚨 Incident Response | Supporting investigation and response |
 
 ---
-
 ## 🔬 Projects
 
 Explore my hands-on work, technical investigations, detection development, and security research.
@@ -114,7 +109,6 @@ Explore my hands-on work, technical investigations, detection development, and s
 </details>
 
 ---
-
 ## 📚 Knowledge Base
 
 A collection of technical walkthroughs, research, lessons learned, and cybersecurity resources.
@@ -129,7 +123,6 @@ A collection of technical walkthroughs, research, lessons learned, and cybersecu
 **Coming soon:** Add links to your published articles and walkthroughs.
 
 ---
-
 ## 🤝 Community & Mentorship
 
 Cybersecurity is a community, not a competition.
