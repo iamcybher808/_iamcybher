@@ -11,7 +11,7 @@
 ---
 ##  Navigation.exe
 
-- [👩‍💻 About Me](#-who-is-cy)
+- [👩‍💻 Who Am I](#-who-am-i)
 - [🎯 My Mission](#-the-mission)
 - [🔬 Projects](#-projects)
 - [📚 Knowledge Base](#-knowledge-base)
@@ -19,8 +19,8 @@
 - [📬 Connect](#-lets-connect)
 
 ---
-## 👩‍💻 Who Is Cy?
-I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
+## 👩‍💻 Who Am I?
+Hi, I am Cy. I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
 
 - Adversary Behavior Analysis
 - Email Security
