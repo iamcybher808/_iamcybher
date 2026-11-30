@@ -4,10 +4,7 @@
 
 ### `Detection Engineering | Threat Hunting | Threat Research`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Defending+The+Digital+World;Detecting+Adversaries+Through+Data;Hunting+For+Phishy+ Behavior" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/cwrigh/)
-[![Medium](https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@c.personalblog)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Defending+The+Digital+World;Detecting+Adversaries+Through+Data;Hunting+For+Phishy+Behavior" />
 
 </div>
 
@@ -16,10 +13,9 @@
 
 - [👩‍💻 About Me](#-who-is-cy)
 - [🎯 My Mission](#-the-mission)
-- [🛡️ Areas of Expertise](#-security-specializations)
 - [🔬 Projects](#-projects)
 - [📚 Knowledge Base](#-knowledge-base)
-- [🤝 Community & Mentorship](#-community-&-mentorship)
+- [🤝 Community Building](#-community-building)
 - [📬 Connect](#-lets-connect)
 
 ---
@@ -71,18 +67,6 @@ The tables have turned, but the investigative mindset remains the same.
 </details>
 
 ---
-## 🛡️ Security Specializations
-
-| Domain | Focus |
-|---|---|
-| 🔎 Threat Hunting | Proactive investigation of suspicious activity |
-| ⚙️ Detection Engineering | Building and improving security detections |
-| 🧠 Threat Research | Understanding adversaries and their behaviors |
-| 📊 Security Monitoring | Identifying suspicious events and anomalies |
-| 🎯 Adversary Analysis | Understanding attack techniques and TTPs |
-| 🚨 Incident Response | Supporting investigation and response |
-
----
 ## 🔬 Projects
 
 Explore my hands-on work, technical investigations, detection development, and security research.
@@ -123,7 +107,7 @@ A collection of technical walkthroughs, research, lessons learned, and cybersecu
 **Coming soon:** Add links to your published articles and walkthroughs.
 
 ---
-## 🤝 Community & Mentorship
+## 🤝 Community Building
 
 Cybersecurity is a community, not a competition.
 
@@ -148,6 +132,9 @@ Interested in cybersecurity, Blue Team operations, threat detection, or knowledg
 Let's connect, collaborate, and continue learning together!
 
 <div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/cwrigh/)
+[![Medium](https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@c.personalblog)
 
 **Stay curious. Think defensively. Hunt proactively.**
 
