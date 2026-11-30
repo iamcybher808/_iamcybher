@@ -2,9 +2,7 @@
 
 ![alt text](image.png)
 
-### `Detection Engineering | Threat Hunting | Threat Research`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Defending+The+Digital+World;Detecting+Adversaries+Through+Data;Hunting+For+Phishy+Behavior" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Defending+The+Digital+World;Detecting+Adversaries+Through+Data;Hunting+For+Phishy+Behavior" />
 
 </div>
 
@@ -24,7 +22,7 @@ Hi, I am Cy. I am a motivated cybersecurity professional with a strong **Blue Te
 
 - Adversary Behavior Analysis
 - Email Security
-- Threat Detection Engineering
+- Detection Engineering
 - Threat Hunting
 - Threat Research
 - Security Monitoring & Response
@@ -34,8 +32,6 @@ My passion lies in developing scalable detection capabilities, identifying adver
 But cybersecurity is about more than technology.
 
 I believe in giving back to the community through mentorship, knowledge sharing, and helping emerging professionals build the confidence and technical skills needed to succeed.
-
-ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 ---
 ## 🎯 The Mission
@@ -137,9 +133,5 @@ Let's connect, collaborate, and continue learning together!
 [![Medium](https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@c.personalblog)
 
 **Stay curious. Think defensively. Hunt proactively.**
-
-`[ SYSTEM STATUS: ALWAYS LEARNING ]`
-
-ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 </div>
